@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-16T00:15:43.726283+00:00",
+  "last_updated": "2026-12-16T08:22:49.814250+00:00",
   "stats": {
     "last_7_days": {
       "days": 7,
-      "runs_with_data": 3,
-      "total_workflow_runs": 15,
-      "total_success": 15,
+      "runs_with_data": 4,
+      "total_workflow_runs": 20,
+      "total_success": 20,
       "total_failure": 0,
       "success_rate": 100.0
     },
     "last_30_days": {
       "days": 30,
-      "runs_with_data": 16,
-      "total_workflow_runs": 80,
-      "total_success": 80,
+      "runs_with_data": 17,
+      "total_workflow_runs": 85,
+      "total_success": 85,
       "total_failure": 0,
       "success_rate": 100.0
     }
@@ -21,16 +21,49 @@
   "history": [
     {
       "date": "2026-12-16",
-      "orchestrator_ran": false,
-      "orchestrator_status": "not_run",
-      "orchestrator_url": null,
-      "workflows": {},
+      "orchestrator_ran": true,
+      "orchestrator_status": "queued",
+      "orchestrator_url": "https://github.com/jackiectl2/tensordict/actions/runs/49696232752",
+      "orchestrator_run_id": 49696232752,
+      "workflows": {
+        "test-linux.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jackiectl2/tensordict/actions/runs/49696232752/job/153082112924",
+          "display_name": "Linux Tests"
+        },
+        "test-macos.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jackiectl2/tensordict/actions/runs/49696232752/job/153082113488",
+          "display_name": "MacOS Tests"
+        },
+        "test-rl-gpu.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jackiectl2/tensordict/actions/runs/49696232752/job/153082112909",
+          "display_name": "RL GPU Tests"
+        },
+        "docs.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jackiectl2/tensordict/actions/runs/49696232752/job/153082112801",
+          "display_name": "Documentation"
+        },
+        "benchmarks.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/jackiectl2/tensordict/actions/runs/49696232752/job/153082112915",
+          "display_name": "Benchmarks"
+        }
+      },
       "summary": {
-        "total": 0,
-        "success": 0,
+        "total": 5,
+        "success": 5,
         "failure": 0,
         "skipped": 0,
-        "success_rate": null
+        "other": 0,
+        "success_rate": 100.0
       }
     },
     {
